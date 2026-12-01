@@ -93,7 +93,7 @@ describe("sendToChannel", () => {
     expect(calls[0].init!.headers!.Title).toBe("=?UTF-8?B?PT94Pz0=?=");
   });
 
-  it("posts a Discord embed", async () => {
+  it("posts readable Discord content with the alert embed", async () => {
     const { deps: d, calls } = deps();
     await sendToChannel(
       {
@@ -109,6 +109,8 @@ describe("sendToChannel", () => {
     const payload = JSON.parse(calls[0].init!.body!);
     expect(payload).toMatchObject({
       username: "Termix",
+      content: "Disk full",
+      allowed_mentions: { parse: [] },
       embeds: [
         {
           title: "Disk full",
