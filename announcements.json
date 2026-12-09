@@ -1,5 +1,22 @@
 [
   {
+    "id": "help-us-simplify-termix",
+    "title": "Help us simplify Termix",
+    "body": "We're making Termix simpler and want to know what you use. The survey takes a few minutes.",
+    "severity": "info",
+    "date": "2026-12-09T19:08:41.000Z",
+    "expires": "2026-12-23T19:08:41.000Z",
+    "newUsers": true,
+    "audience": "everyone",
+    "display": "popup",
+    "actions": [
+      {
+        "label": "Take the survey",
+        "url": "https://forms.gle/7Q9jzMzLcqEqRjYa9"
+      }
+    ]
+  },
+  {
     "id": "guacd-is-no-longer-needed-for-remote-desktop",
     "title": "guacd is no longer needed for Remote Desktop",
     "body": "The Remote Desktop plugin now has its own built-in engine for RDP, VNC and Telnet, so you no longer need a guacd container.\n\nIf you run one only for Termix, you can remove it. You can still use an external guacd if you want to: turn on Use an external guacd in the Remote Desktop admin settings.",
