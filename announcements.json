@@ -1,8 +1,8 @@
 [
   {
     "id": "help-us-simplify-termix",
-    "title": "Help us simplify Termix",
-    "body": "We're making Termix simpler and want to know what you use. The survey takes a few minutes.",
+    "title": "Termix survey",
+    "body": "We made a survey about simplifying Termix and improving stability/feature creep. It should only take a few minutes, I would appreciate it if you filled it out.",
     "severity": "info",
     "date": "2026-12-09T19:08:41.000Z",
     "expires": "2026-12-23T19:08:41.000Z",

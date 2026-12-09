@@ -1,5 +1,5 @@
 ---
-title: "Help us simplify Termix"
+title: "Termix survey"
 # info, success, warning or critical
 severity: info
 # When it goes live. A future date waits until then.
@@ -18,4 +18,4 @@ actions:
     url: https://forms.gle/7Q9jzMzLcqEqRjYa9
 ---
 
-We're making Termix simpler and want to know what you use. The survey takes a few minutes.
+We made a survey about simplifying Termix and improving stability/feature creep. It should only take a few minutes, I would appreciate it if you filled it out.
