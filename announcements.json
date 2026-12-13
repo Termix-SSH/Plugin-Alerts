@@ -1,5 +1,26 @@
 [
   {
+    "id": "vote-on-the-new-layout",
+    "title": "Vote on the new layout",
+    "body": "Termix 27.1 gets a new, simpler layout and you can help pick it. Try the five options, then vote for your favorite. Rank them by how they feel to use, not by what works yet, since some parts are unfinished.",
+    "severity": "info",
+    "date": "2026-12-13T18:33:19.000Z",
+    "expires": "2026-12-27T18:33:19.000Z",
+    "newUsers": true,
+    "audience": "everyone",
+    "display": "popup",
+    "actions": [
+      {
+        "label": "See the layouts",
+        "url": "https://termix-layouts.pages.dev/"
+      },
+      {
+        "label": "Vote",
+        "url": "https://forms.gle/sA7TAD3PwRVoQRVB8"
+      }
+    ]
+  },
+  {
     "id": "help-us-simplify-termix",
     "title": "Termix survey",
     "body": "We made a survey about simplifying Termix and improving stability/feature creep. It should only take a few minutes, I would appreciate it if you filled it out.",
