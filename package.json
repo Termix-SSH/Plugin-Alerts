@@ -16,8 +16,8 @@
     "announce:check": "node scripts/announce.ts check"
   },
   "dependencies": {
-    "lucide-react": "^1.86.0",
-    "nodemailer": "^10.6.3"
+    "lucide-react": "^1.89.0",
+    "nodemailer": "^10.6.6"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
@@ -32,8 +32,8 @@
     "husky": "^9.1.7",
     "i18next": "^26.7.2",
     "jsdom": "^31.0.1",
-    "lint-staged": "^17.6.3",
-    "prettier": "3.10.1",
+    "lint-staged": "^17.7.0",
+    "prettier": "3.10.2",
     "react-i18next": "^17.1.13",
     "vitest": "^5.1.2",
     "yaml": "^2.9.1"
