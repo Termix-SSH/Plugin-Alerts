@@ -5,7 +5,7 @@ severity: info
 # When it goes live. A future date waits until then.
 date: 2026-12-09T19:08:41Z
 # Optional. A date, or how long after date: 12h, 7d, 2w
-expires: 2w
+expires: 2026-12-13T18:50:00Z
 # Users who sign up after date only get it when this is true.
 newUsers: true
 # everyone or admins
